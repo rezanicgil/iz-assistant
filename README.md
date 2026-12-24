@@ -11,7 +11,7 @@ This is the code that runs there: the visitor's window, my desk, the API and the
 ## What happens to a question
 
 1. **The browser prepares it.** Voice messages and PDFs become text on the visitor’s device. The recording and the file never leave it. Images are made smaller first. ([prepare.ts](iz/src/prepare.ts), [voice-worker.ts](iz/src/voice-worker.ts))
-2. **The API checks the visitor.** It verifies a signed cookie, the origin, the visitor's choice about AI and a rate limit. ([iz.js](api/iz.js))
+2. **The API checks the visitor.** It verifies a signed cookie, the origin and the visitor's choice about AI. Limits count by browser and by network address, because a cookie is easy to drop. ([iz.js](api/iz.js))
 3. **It sets money aside.** Before each model call, a Redis script reserves an upper estimate of its cost. The real cost replaces the reservation afterwards. If the day's $1.50 or the month's $40 would be exceeded, no call is made. ([ai.mjs](api/_utils/iz/ai.mjs))
 4. **The model drafts an answer** and names the records it used. It has no tools and cannot open a form, a calendar or a link by itself.
 5. **The server checks the draft** against those records. A draft with an unknown source, a number that the records do not have, a link or personal data is not sent. ([check.mjs](api/_utils/iz/reply-check/check.mjs))
@@ -24,6 +24,8 @@ Buttons such as "Meet Rezan" skip steps 3 to 5. Their text is fixed, so they are
 - The socket only says that something changed. Messages are read over HTTPS, where every request is authorised again. A lost connection falls back to polling. ([channel.ts](iz/src/channel.ts))
 - İz stops answering when I join. The visitor sees who is writing.
 - Saved chats are encrypted with AES-256-GCM. Each record is bound to its own key, so it cannot be moved into another chat. They expire within 30 days. ([core.mjs](api/_utils/iz/core.mjs), [records.mjs](api/_utils/iz/records.mjs))
+
+![My desk with the same chat](docs/desk.png)
 
 ## How often it is wrong
 
