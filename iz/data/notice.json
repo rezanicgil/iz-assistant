@@ -1,0 +1,42 @@
+{
+  "version": "iz-web-2026-12-18.2",
+  "contact": "rezanicgil@gmail.com",
+  "sections": [
+    [
+      "Kim ve neden?",
+      "Who and why?",
+      "Veri sorumlusu Muhammet Rezan İçgil, İstanbul. İz, Rezan’ın çalışmalarını tanıtır, sorularını yanıtlar ve kendisiyle iletişim kurmana yardımcı olur. Bu hizmeti kullanmak isteğe bağlı. Özel, hassas, gizli veya üçüncü kişilere ait bilgi paylaşma.",
+      "The controller is Muhammet Rezan İçgil in Istanbul. İz explains his work, answers questions and helps you contact him. Use is optional. Please avoid sensitive or confidential information and personal data about other people."
+    ],
+    [
+      "Başlamadan önce",
+      "Before you start",
+      "Bu metni okuduğunu belirtmen aydınlatma içindir. Sohbet, takma ad ve tercihler elektronik olarak alınır. Takma ad isteğe bağlı. Hizmet güvenliği için oturum çerezi, rastgele oturum kodu, tercih zamanı, metin sürümü ve kısa süreli istek sayaçları kullanılır. Kötüye kullanımı önlemek için bağlantı adresinden geçici bir özet oluşturulur. Hakaret ve spam durumunda beş dakika ara verilir.",
+      "Acknowledging this notice is separate from agreeing to save a chat or use AI. Your messages, optional nickname and choices are collected electronically. A session cookie, random identifier, notice version, time of choice and short-lived counters protect the service. A temporary network identifier helps prevent abuse. Abuse or spam may trigger a five-minute pause."
+    ],
+    [
+      "Geçici veya kayıtlı sohbet",
+      "Temporary or saved chat",
+      "Beş dakikalık hareketsizlik sohbeti kapatır. Geçici sohbet arşivlenmez. Kayıtlı sohbeti yenilemeden sonra sürdürebilmek için sekmede rastgele bir anahtar ve pencere durumu tutulur. Canlı sohbette yazıyor, iletildi ve okundu bilgileri paylaşılır. Bağlam için son dört yazışmadan kesitler oturum süresince şifreli işlenir. Kayıtlı sohbete izin verirsen adın bu tarayıcıda 30 gün hatırlanır. Rezan mesajlarını, eklerden çıkan metinleri, puanları ve zamanları, engellenmiş sohbet metinlerini ve olayları en fazla 30 gün görebilir ve açık sohbete katılabilir. Katıldığında sana bildirilir. Taslak gönderilmez. Veri kullanımı menüsünden arşivini ve kayıtlı adını silebilirsin.",
+      "Chats close after five inactive minutes. Temporary chats are not archived. To resume saved chats after a reload, the tab stores a random key and window state. Live chat shares typing, delivery and read status. Encrypted excerpts of up to four exchanges provide context while you chat. In saved chat your browser remembers your name for 30 days. Rezan can access messages, extracted text, ratings, timestamps, blocked chat messages and events for up to 30 days. He can join while the chat is open. You’ll see when he joins. Drafts stay private. Delete the archive or saved name in Data use."
+    ],
+    [
+      "Yapay zeka ve ekler",
+      "AI and attachments",
+      "Profil ve iletişim düğmeleri yapay zeka gerektirmez. Ayrı izin verirsen sorunu, en fazla dört yazışmadan kesitleri, eklediğin küçültülmüş görseli veya cihazında çıkarılan PDF ya da ses metnini yanıt için Anthropic’e iletiriz. Özgün ses ve PDF tarayıcıda kalır. İzni kapatmak sonraki gönderimleri durdurur. Sağlayıcının kendi kayıtlarını silmez. İz yanılabilir.",
+      "The profile and contact buttons work without AI. With separate permission we send your question, excerpts of up to four exchanges and a resized image or locally extracted PDF or audio text to Anthropic for an answer. Original audio and PDFs stay in the browser. Revoking permission stops future transfers. It does not delete provider records. İz can make mistakes."
+    ],
+    [
+      "Mesajlar ve görüşmeler",
+      "Messages and meetings",
+      "Formlardaki bilgiler, canlı görüşme ve değerlendirmeler modele gitmez. Rezan formdaki konu, mesaj, iş ve iletişim bilgilerini talebini yanıtlamak için kullanır. Özel formlar ve değerlendirmeler en çok 30 gün saklanır. Mesajını sonuç ekranından geri çekebilirsin. Canlı görüşmede seçtiğin ad ve yazdıkların Rezan’a görünür. Randevu Google Takvim’de ayrıca onaylanır.",
+      "Forms, live conversations and surveys stay out of AI. Rezan uses your form details to respond. Forms and feedback expire within 30 days. You can withdraw a message on the confirmation screen. Your chosen name and messages are visible to Rezan during live chat. Booking requires separate confirmation on Google Calendar."
+    ],
+    [
+      "Hizmet sağlayıcılar ve başvuru",
+      "Service providers and your rights",
+      "Site Vercel’de barınır. Şifreli kayıtlar Upstash üzerinde işlenir. Bu hizmetler ve isteğe bağlı Anthropic kullanımı yurt dışında veri işlenmesine yol açabilir. Google Takvim ve LinkedIn ayrı hizmetlerdir. Güvenlik için meşru menfaat, talep ve sözleşme öncesi iletişim için ilgili işlem şartları, isteğe bağlı arşiv ve yapay zeka için açık rıza esas alınır. KVKK 11. madde kapsamındaki bilgi, düzeltme, silme ve itiraz taleplerini aşağıdaki adrese iletebilirsin.",
+      "Vercel hosts the site. Upstash processes encrypted records. These services and optional Anthropic processing may take place abroad. Google Calendar and LinkedIn are separate services. Purposes include service security under legitimate interest and handling requests or pre-contract enquiries. Optional archiving and AI are based on consent. Use the address below for access, correction, deletion and objection requests under Article 11 of Türkiye’s data protection law."
+    ]
+  ]
+}

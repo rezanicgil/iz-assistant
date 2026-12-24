@@ -1,0 +1,8 @@
+node_modules
+.env
+.DS_Store
+public/iz/build/
+public/iz/models/whisper-base/*
+!public/iz/models/whisper-base/LICENSE
+!public/iz/models/whisper-base/generation_config.json
+screenshots/

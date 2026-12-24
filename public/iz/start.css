@@ -1,0 +1,26 @@
+:host{font:600 14px Inter,system-ui,sans-serif;color:#182644}
+:host{--iz-bottom:calc(env(safe-area-inset-bottom,0px) + 24px)}
+.iz-start,.launch {
+  appearance:none;position:fixed;z-index:500;right:max(24px,env(safe-area-inset-right,0px));bottom:var(--iz-bottom);
+  display:flex;align-items:center;gap:9px;font:650 14px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.35px;
+  padding:6px 19px 6px 8px;min-height:58px;cursor:pointer;border-radius:100px;
+  background:linear-gradient(145deg,#fffffffa,#f2f6fff5);color:#142540;border:1px solid #fff;
+  box-shadow:inset 0 -2px 3px #fff,0 0 0 1px #3147731a,0 6px 19px #143e9514,0 16px 40px #1349c212;
+  transition:box-shadow .2s,transform .23s,bottom .26s;touch-action:manipulation
+}
+.iz-start[hidden],.launch[hidden]{display:none}
+.iz-start img,.launch img{width:42px;height:42px;transform:rotate(-4deg);transition:transform .32s cubic-bezier(.2,.9,.28,1.6)}
+.iz-start:focus-visible,.launch:focus-visible{outline:3px solid #2154e0;outline-offset:3px}
+.iz-start:hover,.launch:hover{transform:translateY(-3px);box-shadow:0 0 0 1px #4d81ea42,0 10px 30px #2b5bc32b}
+.iz-start:hover img,.launch:hover img{transform:rotate(7deg) scale(1.08)}
+.iz-start[aria-busy=true] img{animation:iz-loading .6s ease-in-out infinite alternate}
+@keyframes iz-loading{to{transform:translateY(-4px) rotate(8deg)}}
+@media(max-width:935px){
+  .iz-start,.launch{padding:4px;width:54px;min-height:54px;height:54px;justify-content:center;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 18px)}
+  .iz-start span,.launch span{display:none}
+  :host(:not([low])) .iz-start,:host(:not([low])) .launch{bottom:calc(env(safe-area-inset-bottom,0px) + 94px)}
+  :host(:not([low])) .feedback-prompt{bottom:calc(env(safe-area-inset-bottom,0px) + 162px)}
+}
+@media(prefers-reduced-motion:reduce){.iz-start,.launch,.iz-start img,.launch img{transition:none!important;animation:none!important}}
+@media print{.iz-start,.launch,.window,.feedback-prompt{display:none!important}}
+.iz-start + a{position:fixed;right:20px;bottom:calc(var(--iz-bottom) + 165px);z-index:501;background:white;color:#1656d0;padding:12px;border-radius:24px}
