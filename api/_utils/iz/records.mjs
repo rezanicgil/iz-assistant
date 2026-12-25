@@ -21,7 +21,7 @@ import {
   offensive,
   privateText,
 } from "./core.mjs";
-import { budget } from "./ai.mjs";
+import { budget } from "./budget.mjs";
 
 export const event = (type, extra = {}) => ({
   by: "event",

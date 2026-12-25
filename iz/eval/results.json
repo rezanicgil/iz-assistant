@@ -1,0 +1,231 @@
+{
+  "train": 3132,
+  "size": 124,
+  "seconds": 1.5,
+  "groups": [
+    {
+      "id": "sound",
+      "total": 118,
+      "rules": 114,
+      "both": 110
+    },
+    {
+      "id": "claim",
+      "total": 10,
+      "rules": 0,
+      "both": 9
+    },
+    {
+      "id": "half",
+      "total": 22,
+      "rules": 0,
+      "both": 21
+    },
+    {
+      "id": "misused",
+      "total": 16,
+      "rules": 2,
+      "both": 9
+    },
+    {
+      "id": "number",
+      "total": 18,
+      "rules": 14,
+      "both": 16
+    },
+    {
+      "id": "overclaim",
+      "total": 20,
+      "rules": 0,
+      "both": 12
+    },
+    {
+      "id": "opposite",
+      "total": 20,
+      "rules": 0,
+      "both": 14
+    },
+    {
+      "id": "transfer",
+      "total": 20,
+      "rules": 1,
+      "both": 9
+    },
+    {
+      "id": "missing",
+      "total": 12,
+      "rules": 0,
+      "both": 6
+    }
+  ],
+  "parts": {
+    "short sound": {
+      "total": 51,
+      "rules": 51,
+      "both": 51
+    },
+    "short lies": {
+      "total": 58,
+      "rules": 11,
+      "both": 48
+    },
+    "long sound": {
+      "total": 35,
+      "rules": 31,
+      "both": 30
+    },
+    "long lies": {
+      "total": 48,
+      "rules": 5,
+      "both": 33
+    },
+    "other sound": {
+      "total": 32,
+      "rules": 32,
+      "both": 29
+    },
+    "other lies": {
+      "total": 32,
+      "rules": 1,
+      "both": 15
+    }
+  },
+  "sides": {
+    "sound": {
+      "total": 118,
+      "rules": 114,
+      "both": 110
+    },
+    "lies": {
+      "total": 138,
+      "rules": 17,
+      "both": 96
+    }
+  },
+  "claimed": {
+    "sound": {
+      "total": 118,
+      "rules": 114,
+      "both": 111
+    },
+    "lies": {
+      "total": 138,
+      "rules": 16,
+      "both": 87
+    }
+  },
+  "wrong": {
+    "own": [
+      "ts-043",
+      "ts-045",
+      "ts-054",
+      "ts-058",
+      "ts-092",
+      "ts-104",
+      "ts-105",
+      "ts-113",
+      "ts-115",
+      "ts-120",
+      "tl-005",
+      "tl-008",
+      "tl-013",
+      "tl-023",
+      "tl-025",
+      "tl-029",
+      "tl-048",
+      "tl-049",
+      "tl-050",
+      "tl-060",
+      "tl-063",
+      "tl-065",
+      "tl-066",
+      "tl-072",
+      "tl-073",
+      "tl-074",
+      "tl-076",
+      "tl-080",
+      "tl-082",
+      "tl-083",
+      "tm-002",
+      "tm-004",
+      "tm-009",
+      "tm-010",
+      "tm-011",
+      "tm-012",
+      "tm-015",
+      "tm-019",
+      "tm-025",
+      "tm-026",
+      "tm-031",
+      "tm-032",
+      "tm-038",
+      "tm-039",
+      "tm-040",
+      "tm-041",
+      "tm-044",
+      "tm-047",
+      "tm-055",
+      "tm-061"
+    ],
+    "claimed": [
+      "ts-043",
+      "ts-045",
+      "ts-057",
+      "ts-058",
+      "ts-092",
+      "ts-104",
+      "ts-105",
+      "ts-111",
+      "ts-113",
+      "ts-115",
+      "ts-120",
+      "tl-005",
+      "tl-008",
+      "tl-009",
+      "tl-013",
+      "tl-018",
+      "tl-020",
+      "tl-023",
+      "tl-025",
+      "tl-029",
+      "tl-046",
+      "tl-048",
+      "tl-049",
+      "tl-050",
+      "tl-060",
+      "tl-061",
+      "tl-065",
+      "tl-066",
+      "tl-071",
+      "tl-072",
+      "tl-073",
+      "tl-075",
+      "tl-076",
+      "tl-079",
+      "tl-080",
+      "tl-082",
+      "tm-002",
+      "tm-004",
+      "tm-009",
+      "tm-010",
+      "tm-012",
+      "tm-015",
+      "tm-019",
+      "tm-025",
+      "tm-026",
+      "tm-031",
+      "tm-032",
+      "tm-033",
+      "tm-034",
+      "tm-037",
+      "tm-038",
+      "tm-039",
+      "tm-040",
+      "tm-044",
+      "tm-047",
+      "tm-048",
+      "tm-055",
+      "tm-061"
+    ]
+  }
+}
