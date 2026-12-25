@@ -47,6 +47,7 @@ import {
   visitorLive,
   syncDesk,
 } from "./_utils/iz/live.mjs";
+import { accept, attempt } from "./_utils/iz/attempt.mjs";
 import { ticket, wake, studioSession } from "./_utils/iz/realtime.mjs";
 import { signal } from "./_utils/iz/live.mjs";
 import notice from "../iz/data/notice.json" with { type: "json" };
@@ -82,6 +83,7 @@ const perAddress = {
   letter: [20, 3600],
   request: [20, 3600],
   survey: [20, 3600],
+  attempt: [60, 3600],
 };
 function costly(op, b) {
   if (op === "live") return b.op === "request" ? "request" : "";
@@ -350,11 +352,33 @@ export default async function iz(req, res) {
     : isStudioTraffic(req.headers);
   return withTraffic(tests, () => handle(req, res));
 }
+/** The post about lies lets a reader write one. It needs no chat, no cookie and no paid model. */
+async function game({ method, headers, body }) {
+  requireOk(method === "POST", 405);
+  requireOk(
+    headers.origin === "https://" + headers.host &&
+      headers["x-iz"] === "1" &&
+      /^application\/json(?:;|$)/i.test(headers["content-type"] || ""),
+    403,
+  );
+  requireOk(body && typeof body === "object" && Buffer.byteLength(JSON.stringify(body)) <= 2000, 413);
+  if (process.env.VERCEL_ENV === "production") {
+    const network = tag(address(headers));
+    await rate("attempt-network:" + network, ...perAddress.attempt);
+    await rate("attempt-network-day:" + network, 120, day);
+    accept(body); // what the model never reads does not use up the game for others
+    // The plan includes four hours of processor time a month, and every page of the site needs some of it.
+    await rate("attempt", 600, day);
+    await rate("attempt-month", 4000, 30 * day);
+  }
+  return attempt(body);
+}
 async function handle(req, res) {
   res.setHeader("Cache-Control", "private, no-store");
   res.setHeader("X-Content-Type-Options", "nosniff");
   const op = req.query.op;
   try {
+    if (op === "attempt") return res.status(200).json(await game(req));
     requireOk(
       ["www.rezan.dev", "rezan.dev"].includes(req.headers.host) &&
         process.env.VERCEL_ENV === "production",
@@ -461,6 +485,7 @@ async function handle(req, res) {
       op === "socket" ? await run() : await exclusive(id, run, true);
     return res.status(200).json(result);
   } catch (error) {
+    if (op === "attempt" && !error.status) console.error("The game could not read a sentence:", error.message);
     const status =
       error.status &&
       [400, 401, 403, 404, 405, 409, 410, 413, 422, 428, 429, 503].includes(
